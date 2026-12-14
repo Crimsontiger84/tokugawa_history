@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>도쿠가와 이에야스와 십육신장</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
     <header class="hero">
@@ -60,51 +60,55 @@
                 <p>생존을 위한 처절한 사투부터 천하 패권을 쥔 결정적 전투까지</p>
             </div>
             <div class="wars-timeline">
-                <div class="war-card">
-                    <div class="war-img placeholder">
-                        <span>이미지 생성 대기중 (오케하자마)</span>
+                <div class="war-card" data-war-id="okehazama">
+                    <div class="war-img">
+                        <img src="images/war_okehazama.jpg" alt="오케하자마 전투 수묵화">
                     </div>
                     <div class="war-info">
                         <h3>오케하자마 전투 (1560)</h3>
                         <p class="opponent"><strong>상대:</strong> 오다 노부나가</p>
                         <p>이마가와 요시모토의 수하로 참전. 요시모토가 노부나가에게 기습당해 전사한 후, 이에야스는 이를 계기로 이마가와가로부터 독립하게 됩니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
 
-                <div class="war-card">
-                    <div class="war-img placeholder">
-                        <span>이미지 생성 대기중 (미카와 일향종)</span>
+                <div class="war-card" data-war-id="mikawa_ikko">
+                    <div class="war-img">
+                        <img src="images/war_mikawa_ikko.jpg" alt="미카와 일향종의 난 수묵화">
                     </div>
                     <div class="war-info">
                         <h3>미카와 일향종의 난 (1563~1564)</h3>
                         <p class="opponent"><strong>상대:</strong> 일향종 문도 및 반란 가신들</p>
                         <p>영지 내 종교 세력과의 대립. 혼다 다다카쓰 등은 충성을 바쳤으나, 혼다 마사노부, 와타나베 모리쓰나 등 일부 가신이 반란군에 가담하는 위기를 겪었으나 무사히 진압했습니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
 
-                <div class="war-card">
-                    <div class="war-img placeholder">
-                        <span>이미지 생성 대기중 (아네가와)</span>
+                <div class="war-card" data-war-id="anegawa">
+                    <div class="war-img">
+                        <img src="images/war_anegawa.jpg" alt="아네가와 전투 수묵화">
                     </div>
                     <div class="war-info">
                         <h3>아네가와 전투 (1570)</h3>
                         <p class="opponent"><strong>상대:</strong> 아사쿠라 요시카게, 아자이 나가마사 연합군</p>
                         <p>오다 노부나가와 동맹(기요스 동맹)을 맺고 참전. 도쿠가와 군이 아사쿠라 군을 상대로 맹활약하며 연합군의 승리를 이끌었습니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
 
-                <div class="war-card">
-                    <div class="war-img placeholder">
-                        <span>이미지 생성 대기중 (미카타가하라)</span>
+                <div class="war-card" data-war-id="mikatagahara">
+                    <div class="war-img">
+                        <img src="images/war_mikatagahara.jpg" alt="미카타가하라 전투 수묵화">
                     </div>
                     <div class="war-info">
                         <h3>미카타가하라 전투 (1572)</h3>
                         <p class="opponent"><strong>상대:</strong> 다케다 신겐</p>
                         <p>전국 최강이라 불리던 다케다의 기마 군단에게 처참한 패배를 당한 전투. 이에야스는 구사일생으로 도망쳤으며, 이 패배를 잊지 않기 위해 자신의 공포에 질린 모습을 초상화로 남겼습니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
 
-                <div class="war-card">
+                <div class="war-card" data-war-id="nagashino">
                     <div class="war-img placeholder">
                         <span>이미지 생성 대기중 (나가시노)</span>
                     </div>
@@ -112,50 +116,55 @@
                         <h3>나가시노 전투 (1575)</h3>
                         <p class="opponent"><strong>상대:</strong> 다케다 가쓰요리</p>
                         <p>오다-도쿠가와 연합군이 목책과 3단 철포(조총) 전술을 활용해 다케다의 무적 기마 군단을 궤멸시킨 일본 전쟁사의 기념비적인 전투입니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
 
-                <div class="war-card">
-                    <div class="war-img placeholder">
-                        <span>이미지 생성 대기중 (고마키-나가쿠테)</span>
+                <div class="war-card" data-war-id="komaki_nagakute">
+                    <div class="war-img">
+                        <img src="images/war_komaki_nagakute.jpg" alt="고마키·나가쿠테 전투 수묵화">
                     </div>
                     <div class="war-info">
                         <h3>고마키·나가쿠테 전투 (1584)</h3>
                         <p class="opponent"><strong>상대:</strong> 도요토미 히데요시</p>
                         <p>혼노지의 변 이후 오다 가문의 후계 자리를 둘러싼 싸움. 전술적으로는 이에야스가 히데요시 군을 격파했으나, 전략적으로는 히데요시의 압도적 세력에 굴복하여 신하로 들어가게 됩니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
 
-                <div class="war-card">
-                    <div class="war-img placeholder">
-                        <span>이미지 생성 대기중 (오다와라)</span>
+                <div class="war-card" data-war-id="odawara">
+                    <div class="war-img">
+                        <img src="images/war_odawara.jpg" alt="오다와라 정벌 수묵화">
                     </div>
                     <div class="war-info">
                         <h3>오다와라 정벌 (1590)</h3>
                         <p class="opponent"><strong>상대:</strong> 호조 우지마사</p>
                         <p>도요토미 히데요시의 천하 통일 마지막 단계. 이에야스는 선봉으로 활약하여 간토의 패자 호조 가문을 멸망시켰으나, 그 대가로 선조 대대로의 영지(미카와 등)를 빼앗기고 에도(도쿄)로 이봉(영지 이동)됩니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
 
-                <div class="war-card">
-                    <div class="war-img placeholder">
-                        <span>이미지 생성 대기중 (세키가하라)</span>
+                <div class="war-card" data-war-id="sekigahara">
+                    <div class="war-img">
+                        <img src="images/war_sekigahara.jpg" alt="세키가하라 전투 수묵화">
                     </div>
                     <div class="war-info">
                         <h3>세키가하라 전투 (1600)</h3>
                         <p class="opponent"><strong>상대:</strong> 이시다 미쓰나리 (서군)</p>
                         <p>히데요시 사후, 천하의 패권을 두고 벌어진 일본 역사상 최대의 내전. 이에야스(동군)는 서군의 분열과 배신을 유도하여 단 하루 만에 대승을 거두고 사실상 천하를 장악합니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
 
-                <div class="war-card">
-                    <div class="war-img placeholder">
-                        <span>이미지 생성 대기중 (오사카)</span>
+                <div class="war-card" data-war-id="osaka">
+                    <div class="war-img">
+                        <img src="images/war_osaka.jpg" alt="오사카 전투 수묵화">
                     </div>
                     <div class="war-info">
                         <h3>오사카 전투 (1614~1615)</h3>
                         <p class="opponent"><strong>상대:</strong> 도요토미 히데요리</p>
                         <p>오사카 겨울의 진과 여름의 진. 이에야스는 막부에 위협이 되는 도요토미 가문을 철저히 멸망시켜 에도 막부 260년 평화의 기틀을 확고히 다졌습니다.</p>
+                        <button type="button" class="war-more">자세히 보기 &rarr;</button>
                     </div>
                 </div>
             </div>
@@ -192,13 +201,13 @@
                 <div class="modal-text">
                     <h2 id="modal-title"></h2>
                     <h4 id="modal-role"></h4>
-                    <p id="modal-desc"></p>
+                    <div id="modal-desc" class="modal-desc"></div>
                 </div>
             </div>
         </div>
     </div>
 
-    <script src="app.js"></script>
+    <script src="app.js?v=2"></script>
 </body>
 </html>
 
