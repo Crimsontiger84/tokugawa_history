@@ -207,7 +207,7 @@ const warsData = {
         id: 'nagashino',
         title: '나가시노 전투 (1575)',
         subtitle: '상대: 다케다 가쓰요리 | 일본 전쟁사의 패러다임 전환',
-        img: null,
+        img: 'images/war_nagashino.jpg',
         details: [
             {
                 heading: '배경',
