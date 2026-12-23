@@ -126,7 +126,7 @@ const generalsData = {
         id: 'okubo_tadayo',
         name: '오쿠보 다다요 (1532~1594)',
         role: '도쿠가와 십육신장 · 미카와 무사단의 기둥',
-        img: 'images/okubo_tadayo.png',
+        img: 'images/okubo_tadayo.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -150,7 +150,7 @@ const generalsData = {
         id: 'okubo_tadasuke',
         name: '오쿠보 다다스케 (1537~1613)',
         role: '도쿠가와 십육신장 · 불굴의 맹장',
-        img: 'images/okubo_tadasuke.png',
+        img: 'images/okubo_tadasuke.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -174,7 +174,7 @@ const generalsData = {
         id: 'torii_mototada',
         name: '토리이 모토타다 (1539~1600)',
         role: '도쿠가와 십육신장 · 미카와 충절의 상징',
-        img: 'images/torii_mototada.png',
+        img: 'images/torii_mototada.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -198,7 +198,7 @@ const generalsData = {
         id: 'torii_tadayoshi',
         name: '토리이 다다요시 (?~1572)',
         role: '도쿠가와 십육신장 · 가문 재건의 수호자',
-        img: 'images/torii_tadayoshi.png',
+        img: 'images/torii_tadayoshi.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -222,7 +222,7 @@ const generalsData = {
         id: 'hattori_hanzo',
         name: '핫토리 한조 마사나리 (1542~1596)',
         role: '도쿠가와 십육신장 · 오니 한조(鬼半蔵)',
-        img: 'images/hattori_hanzo.png',
+        img: 'images/hattori_hanzo.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -246,7 +246,7 @@ const generalsData = {
         id: 'watanabe_moritsuna',
         name: '와타나베 모리쓰나 (1542~1620)',
         role: '도쿠가와 십육신장 · 창의 한조(槍の半蔵)',
-        img: 'images/watanabe_moritsuna.png',
+        img: 'images/watanabe_moritsuna.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -270,7 +270,7 @@ const generalsData = {
         id: 'hiraiwa_chikayoshi',
         name: '히라이와 지카요시 (1542~1612)',
         role: '도쿠가와 십육신장 · 인질 시절의 동반자',
-        img: 'images/hiraiwa_chikayoshi.png',
+        img: 'images/hiraiwa_chikayoshi.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -294,7 +294,7 @@ const generalsData = {
         id: 'naito_masanari',
         name: '나이토 마사나리 (1528~1602)',
         role: '도쿠가와 십육신장 · 백발백중의 명궁',
-        img: 'images/naito_masanari.png',
+        img: 'images/naito_masanari.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
