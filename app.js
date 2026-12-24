@@ -318,7 +318,7 @@ const generalsData = {
         id: 'takagi_kiyohide',
         name: '다카기 기요히데 (1526~1610)',
         role: '도쿠가와 십육신장 · 백전노장의 역전 무장',
-        img: 'images/takagi_kiyohide.png',
+        img: 'images/takagi_kiyohide.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -342,7 +342,7 @@ const generalsData = {
         id: 'yonekitsu_tsuneharu',
         name: '요네키쓰 쓰네하루 (1524~1612)',
         role: '도쿠가와 십육신장 · 문무를 겸비한 노신',
-        img: 'images/yonekitsu_tsuneharu.png',
+        img: 'images/yonekitsu_tsuneharu.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -366,7 +366,7 @@ const generalsData = {
         id: 'matsudaira_yasutada',
         name: '마쓰다이라 야스타다 (1545~1618)',
         role: '도쿠가와 십육신장 · 나가사와 마쓰다이라 당주',
-        img: 'images/matsudaira_yasutada.png',
+        img: 'images/matsudaira_yasutada.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
@@ -390,7 +390,7 @@ const generalsData = {
         id: 'hachiya_tadatsugu',
         name: '하치야 사다쓰구 (1539~1564)',
         role: '도쿠가와 십육신장 · 요절한 초기 선봉장',
-        img: 'images/hachiya_tadatsugu.png',
+        img: 'images/hachiya_tadatsugu.jpg',
         details: [
             {
                 heading: '주요 참전 전투 및 공훈',
