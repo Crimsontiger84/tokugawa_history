@@ -907,6 +907,49 @@ main {
     flex: 1;
 }
 
+.daemang-card-chars {
+    margin-top: 0.85rem;
+    padding-top: 0.7rem;
+    border-top: 1px dashed rgba(212, 175, 55, 0.22);
+    font-size: 0.83rem;
+    color: #a8a8a8;
+    line-height: 1.5;
+}
+
+.daemang-card-chars strong {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.modal-char-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin-top: 0.35rem;
+}
+
+.modal-char-list li {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: #d0d0d0;
+    padding-left: 0.65rem;
+    position: relative;
+}
+
+.modal-char-list li::before {
+    content: '·';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: 900;
+}
+
+.modal-char-list strong {
+    color: #f0d77d;
+    font-weight: 700;
+}
+
 .daemang-more {
     display: inline-block;
     margin-top: 1rem;
